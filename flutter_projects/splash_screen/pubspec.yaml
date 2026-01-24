@@ -1,0 +1,42 @@
+name: splash_screen
+description: "A new splash screen project."
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.3
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  flutter_native_splash: ^2.4.7 # added for splash screen
+
+  flutter_animate: ^4.5.2
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+    - assets/images/logo.jpg
+
+flutter_native_splash:
+  color: "#ffffff"
+  image: assets/images/logo.jpg
+  android: true
+  ios: true
+
+  android_12:
+    color: "#ffffff"
+    image: assets/images/logo.jpg
